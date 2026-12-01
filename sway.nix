@@ -92,6 +92,17 @@ lib.mkIf config.hostSpecifics.extraFeatures.sway {
       dpms on
     }
 
+    # Physically the BenQ stands to the left of the LG panel, which is the
+    # opposite of sway's default left-to-right order. Positions are absolute,
+    # so the LG starts at the BenQ's 1920 px width.
+    output "BNQ BenQ GL2450 41H09227019" {
+      position 0 0
+    }
+
+    output "LG Display 0x02DC Unknown" {
+      position 1920 0
+    }
+
     output "Hewlett Packard HP 27es 3CM9271PKW   " {
       #max_render_time 2
     }
