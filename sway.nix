@@ -99,6 +99,10 @@ lib.mkIf config.hostSpecifics.extraFeatures.sway {
       position 0 0
     }
 
+    output "BNQ BenQ GL2450 C2F02109019" {
+      position 1920 0
+    }
+
     output "LG Display 0x02DC Unknown" {
       position 1920 0
     }
