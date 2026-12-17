@@ -47,9 +47,6 @@
   services.displayManager.ly = {
     enable = true;
     x11Support = false;
-    settings = {
-      tty = 1;
-    };
   };
   services.desktopManager.gnome.enable = true;
 
