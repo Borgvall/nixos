@@ -243,7 +243,7 @@ lib.mkIf config.hostSpecifics.extraFeatures.sway {
     bindsym $mod+Pause exec swaylock
 
     # Toggle the internal laptop screen
-    bindsym $mod+Scroll_Lock output 'LVDS-1' toggle
+    bindsym $mod+Home output 'LVDS-1' toggle
 
     # resize window (you can also use the mouse for that)
     mode "resize" {
