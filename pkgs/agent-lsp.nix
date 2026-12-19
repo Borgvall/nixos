@@ -2,13 +2,13 @@
 
 buildGoModule rec {
   pname = "agent-lsp";
-  version = "0.28.0";
+  version = "0.30.0";
 
   src = fetchFromGitHub {
     owner = "blackwell-systems";
     repo = "agent-lsp";
     rev = "v${version}";
-    hash = "sha256-EGVvDsPPZ7fXbVXDg/mZlAjqlfqOgMURuPbg6kDd4v8=";
+    hash = "sha256-5EvLqEj3Pa1QBC+sg+afSMB05/WGfpPVAXtlGyiK0Hk=";
   };
 
   # entspricht `go install .../cmd/agent-lsp@latest`
