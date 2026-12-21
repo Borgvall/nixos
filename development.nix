@@ -29,6 +29,9 @@ in
       init = {
         defaultBranch = "main";
       };
+      pull = {
+        ff = "only";
+      };
       user = {
         name = "Johannes Röhl";
         email = "joroehl@gmx.de";
