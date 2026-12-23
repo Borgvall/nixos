@@ -9,11 +9,13 @@
     options = [ "compress=zstd" "noatime" "ssd_spread" ];
   };
 
-  boot.loader.efi.canTouchEfiVariables = lib.mkForce true;
-  boot.loader.systemd-boot.enable = true;
+  boot.loader.efi.canTouchEfiVariables = lib.mkForce false;
+  boot.loader.systemd-boot.enable = false;
   boot.loader.grub = {
-    enable = false;
+    enable = true;
     device = "/dev/disk/by-id/usb-SanDisk_Ultra_4C530001241118103473-0:0";
+    efiSupport = true;
+    efiInstallAsRemovable = true;
   };
 
   networking.hostName = "live-usb";
