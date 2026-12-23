@@ -10,7 +10,7 @@
   ];
 
   fileSystems."/live-usb-root/boot" =
-    { device = "/dev/disk/by-uuid/12CE-A600";
+    { device = "/dev/disk/by-uuid/75E9-7899";
       fsType = "vfat";
       options = [ "fmask=0022" "dmask=0022" "noauto" ];
     };
