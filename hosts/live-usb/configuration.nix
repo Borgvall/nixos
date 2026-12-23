@@ -10,6 +10,11 @@
   };
 
   boot.loader.efi.canTouchEfiVariables = lib.mkForce true;
+  boot.loader.systemd-boot.enable = false;
+  boot.loader.grub = {
+    enable = true;
+    device = "/dev/disk/by-id/usb-SanDisk_Ultra_4C530001241118103473-0:0";
+  };
 
   networking.hostName = "live-usb";
 
