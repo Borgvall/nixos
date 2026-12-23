@@ -10,9 +10,9 @@
   };
 
   boot.loader.efi.canTouchEfiVariables = lib.mkForce true;
-  boot.loader.systemd-boot.enable = false;
+  boot.loader.systemd-boot.enable = true;
   boot.loader.grub = {
-    enable = true;
+    enable = false;
     device = "/dev/disk/by-id/usb-SanDisk_Ultra_4C530001241118103473-0:0";
   };
 
