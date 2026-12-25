@@ -1,6 +1,5 @@
 {
   pkgs,
-  lib,
   ...
 }:
 
@@ -18,7 +17,7 @@
       "wheel"
     ];
     uid = 1000;
-    shell = lib.mkDefault pkgs.fish;
+    shell = pkgs.fish;
   };
 
   users.users.test = {

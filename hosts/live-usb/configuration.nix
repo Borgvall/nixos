@@ -23,7 +23,7 @@
   system.stateVersion = "26.11";
 
   # Fish needs implicitly SSE4.1, so use bash for maximum compatibility:
-  users.users.johannes.shell = pkgs.bash;
+  users.users.johannes.shell = lib.mkForce pkgs.bash;
 
   hostSpecifics.preferVulkan = false;
 
