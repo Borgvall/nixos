@@ -24,4 +24,8 @@
     gaming = true;
     virtualization = true;
   };
+
+  hostSpecifics.extraPrograms = {
+    agenticDevelopment = true;
+  };
 }
