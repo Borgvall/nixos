@@ -43,10 +43,8 @@ in
     with pkgs;
     [
       ghc
-      python3
       nixfmt
       nixd
-      basedpyright
       gh
     ] ++ lib.optionals config.hostSpecifics.extraPrograms.agenticDevelopment [
       opencode
