@@ -6,8 +6,6 @@
 }:
 
 let
-  swayhelper = pkgs.callPackage ./pkgs/swayhelper/package.nix { };
-
   mailcommand =
     if config.programs.evolution.enable then "evolution"
     else if config.programs.thunderbird.enable then "thunderbird"
@@ -26,7 +24,6 @@ lib.mkIf config.hostSpecifics.extraFeatures.sway {
       alacritty
       conky
       polkit_gnome
-      swayhelper
     ];
   };
 
@@ -197,9 +194,7 @@ lib.mkIf config.hostSpecifics.extraFeatures.sway {
     # focus the child container
     bindsym $mod+Shift+m focus child
 
-    # switch to workspace; at the end a new workspace is created unless the
-    # current one is an empty temporary workspace, then wrap around
-    bindsym $mod+period exec swayhelper next
+    bindsym $mod+period workspace next
     bindsym $mod+comma workspace prev
     bindsym $mod+1 workspace 1
     bindsym $mod+2 workspace 2
@@ -212,9 +207,7 @@ lib.mkIf config.hostSpecifics.extraFeatures.sway {
     bindsym $mod+9 workspace 9
     bindsym $mod+0 workspace 10
 
-    # move focused container to workspace; at the end a new workspace is
-    # created instead of wrapping around to the first one
-    bindsym $mod+Shift+period exec swayhelper move-next
+    bindsym $mod+Shift+period move container to workspace next
     bindsym $mod+Shift+comma move container to workspace prev
     bindsym $mod+Shift+1 move container to workspace 1
     bindsym $mod+Shift+2 move container to workspace 2
