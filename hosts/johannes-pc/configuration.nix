@@ -20,7 +20,7 @@
   };
 
   hostSpecifics.extraFeatures = {
-    localai = true;
+    localai = false;
     gaming = true;
     virtualization = true;
   };
