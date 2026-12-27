@@ -194,8 +194,8 @@ lib.mkIf config.hostSpecifics.extraFeatures.sway {
     # focus the child container
     bindsym $mod+Shift+m focus child
 
-    bindsym $mod+period workspace next
-    bindsym $mod+comma workspace prev
+    bindsym $mod+period workspace next_on_output
+    bindsym $mod+comma workspace prev_on_output
     bindsym $mod+1 workspace 1
     bindsym $mod+2 workspace 2
     bindsym $mod+3 workspace 3
@@ -207,8 +207,8 @@ lib.mkIf config.hostSpecifics.extraFeatures.sway {
     bindsym $mod+9 workspace 9
     bindsym $mod+0 workspace 10
 
-    bindsym $mod+Shift+period move container to workspace next
-    bindsym $mod+Shift+comma move container to workspace prev
+    bindsym $mod+Shift+period move container to workspace next_on_output
+    bindsym $mod+Shift+comma move container to workspace prev_on_output
     bindsym $mod+Shift+1 move container to workspace 1
     bindsym $mod+Shift+2 move container to workspace 2
     bindsym $mod+Shift+3 move container to workspace 3
