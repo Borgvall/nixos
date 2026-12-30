@@ -72,6 +72,8 @@ lib.mkIf config.hostSpecifics.extraFeatures.gaming {
     winetricks
     wineWow64Packages.staging
 
+    theforceengine
+
     ut1999
     ut2004
   ];
